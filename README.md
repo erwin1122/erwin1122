@@ -1,7 +1,7 @@
 <h1 align="left">Hey there 👋</h1>
 
-<p align="left">My name is Erwin and I work as a software developer in Germany ☺️</p>
-<p align="left">🙌 Creating bugs since 2020<br>📚 I'm currently learning TypeScript</p>
+<p align="left">My name is Erwin and I work as a software developer in Germany :)</p>
+<p align="left">🙌 Creating bugs since 2020</p>
 
 <br>
 
@@ -24,18 +24,3 @@
   <img width="12" />
   <img src="https://cdn.simpleicons.org/dotnet/512BD4" height="40" alt="dot-net logo"  />  
 </div>
-
-<!--
-**erwin1122/erwin1122** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
